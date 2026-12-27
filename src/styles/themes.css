@@ -1,0 +1,14 @@
+/* Each palette is independent of the display mode. Add a palette here and in data/themes.ts. */
+:root{color-scheme:dark;--bg:#0d1119;--surface:#151b26;--surface-2:#202a38;--text:#f2f5fa;--muted:#abb6c8;--line:#2a3546;--header:#0d1119e8;--accent:#82acff;--accent-solid:#3972ea;--on-accent:#fff;--accent-soft:#82acff1b;--shadow:0 20px 65px #0003}
+:root[data-mode=light]{color-scheme:light;--bg:#f6f8fc;--surface:#fff;--surface-2:#edf1f8;--text:#182235;--muted:#536478;--line:#d9e1ed;--header:#f6f8fceb;--shadow:0 20px 65px #213a5a12}
+:root[data-mode=light]{--accent:#245cc5;--accent-solid:#245cc5;--accent-soft:#245cc512}
+:root[data-palette=red]{--accent:#ff8f9b;--accent-solid:#bc364d;--accent-soft:#ff8f9b1b}
+:root[data-mode=light][data-palette=red]{--accent:#aa263f;--accent-solid:#aa263f;--accent-soft:#aa263f12}
+:root[data-palette=green]{--accent:#70dfac;--accent-solid:#167653;--accent-soft:#70dfac1b}
+:root[data-mode=light][data-palette=green]{--accent:#087451;--accent-solid:#087451;--accent-soft:#08745112}
+:root[data-palette=purple]{--accent:#c4b1ff;--accent-solid:#7046cb;--accent-soft:#c4b1ff1b}
+:root[data-mode=light][data-palette=purple]{--accent:#6540bf;--accent-solid:#6540bf;--accent-soft:#6540bf12}
+:root[data-palette=amber]{--accent:#ffcb78;--accent-solid:#8e5008;--accent-soft:#ffcb781b}
+:root[data-mode=light][data-palette=amber]{--accent:#89500b;--accent-solid:#89500b;--accent-soft:#89500b12}
+:root[data-palette=mono]{--accent:#e0e5ee;--accent-solid:#596779;--accent-soft:#c5d0e01a}
+:root[data-mode=light][data-palette=mono]{--accent:#3a4a61;--accent-solid:#3a4a61;--accent-soft:#3a4a6112}
