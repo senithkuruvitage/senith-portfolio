@@ -1,10 +1,10 @@
 {
   "name": "senith-portfolio",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Personal developer portfolio",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/build-project-pages.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },

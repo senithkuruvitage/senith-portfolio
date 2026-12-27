@@ -5,6 +5,7 @@ import './styles/themes.css'
 import './styles/global.css'
 import './styles/layout.css'
 import './styles/components.css'
+import './styles/project-page.css'
 import './styles/motion.css'
 
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>)
