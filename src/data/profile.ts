@@ -10,5 +10,5 @@ export const profile = {
   linkedin: '',
   email: '',
   cv: '', // e.g. /documents/resume.pdf
-  portrait: '', // Optional 2D photo, e.g. /images/senith.webp
+  portrait: '/images/senith.webp',
 }
