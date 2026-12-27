@@ -1,0 +1,5 @@
+import {profile} from '../data/profile'
+import {external,publicAsset} from '../utils/assets'
+export default function About(){
+  return <section id="about" className="section container"><div className="about-panel" data-reveal><div className="about-copy"><p className="eyebrow"><i/> About me</p><h2>Always learning.<br/>Always building<span className="accent">.</span></h2><p className="about-lead">{profile.headline}</p><p>{profile.bio} I'm studying computer science at {profile.university} and growing my skills through personal projects, experimentation and collaboration.</p><div className="actions"><a className="button outline" href={profile.github} {...external}>My GitHub ↗</a>{profile.cv&&<a className="button primary" href={publicAsset(profile.cv)} download>Download résumé ↓</a>}</div></div><div className="about-facts"><div><span>Education</span><strong>{profile.education}</strong><p>{profile.university}</p></div><div><span>Focus</span><strong>Design & development</strong><p>UI/UX · Frontend · Mobile · Games</p></div><div><span>Location</span><strong>{profile.location}</strong></div></div></div></section>
+}
